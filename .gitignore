@@ -25,3 +25,9 @@ Thumbs.db
 # 签名文件（如果用户自己添加）
 *.jks
 *.keystore
+
+# WorkBuddy 工作记忆（用户特定数据）
+.workbuddy/
+
+# 敏感信息
+tk.txt
