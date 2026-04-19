@@ -1,0 +1,27 @@
+# 构建输出
+app/build/
+.gradle/
+local.properties
+
+# 原始 APK 和解包文件（仅用于参考）
+z.apk
+zeroposed-modified.apk
+z-unpacked/
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.cxx/
+.externalNativeBuild/
+
+# 签名文件（如果用户自己添加）
+*.jks
+*.keystore
