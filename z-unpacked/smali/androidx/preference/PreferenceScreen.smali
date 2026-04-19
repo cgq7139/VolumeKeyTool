@@ -1,0 +1,95 @@
+.class public final Landroidx/preference/PreferenceScreen;
+.super Landroidx/preference/PreferenceGroup;
+.source "SourceFile"
+
+
+# instance fields
+.field public final T:Z
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 2
+
+    .line 1
+    const v0, 0x7f0403f2
+
+    .line 4
+    const v1, 0x101008b
+
+    .line 7
+    invoke-static {p1, v0, v1}, Lrikka/shizuku/Il;->d(Landroid/content/Context;II)I
+
+    .line 10
+    move-result v0
+
+    .line 11
+    invoke-direct {p0, p1, p2, v0}, Landroidx/preference/PreferenceGroup;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 14
+    const/4 p1, 0x1
+
+    .line 15
+    iput-boolean p1, p0, Landroidx/preference/PreferenceScreen;->T:Z
+
+    .line 17
+    return-void
+.end method
+
+
+# virtual methods
+.method public final n()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/preference/Preference;->m:Landroid/content/Intent;
+
+    .line 3
+    if-nez v0, :cond_1
+
+    .line 5
+    iget-object v0, p0, Landroidx/preference/Preference;->n:Ljava/lang/String;
+
+    .line 7
+    if-nez v0, :cond_1
+
+    .line 9
+    iget-object v0, p0, Landroidx/preference/PreferenceGroup;->O:Ljava/util/ArrayList;
+
+    .line 11
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 14
+    move-result v0
+
+    .line 15
+    if-nez v0, :cond_0
+
+    .line 17
+    goto :goto_1
+
+    .line 18
+    :cond_0
+    iget-object v0, p0, Landroidx/preference/Preference;->b:Lrikka/shizuku/zk;
+
+    .line 20
+    iget-object v0, v0, Lrikka/shizuku/zk;->k:Lrikka/shizuku/uk;
+
+    .line 22
+    if-eqz v0, :cond_1
+
+    .line 24
+    :goto_0
+    if-eqz v0, :cond_1
+
+    .line 26
+    iget-object v0, v0, Lrikka/shizuku/Dc;->w:Lrikka/shizuku/Dc;
+
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_1
+    :goto_1
+    return-void
+.end method

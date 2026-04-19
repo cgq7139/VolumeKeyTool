@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">音量键工具</string>
+    <string name="service_description">音量键自动发送工具 - 用于自动发送音量上键事件，辅助 Zeroposed 等应用完成确认操作</string>
+    <string name="btn_start">开启</string>
+    <string name="btn_stop">关闭</string>
+    <string name="status_running">状态：运行中</string>
+    <string name="status_stopped">状态：已停止</string>
+    <string name="count_format">已发送：%d 次</string>
+    <string name="service_enabled">✓ 辅助功能已启用</string>
+    <string name="service_disabled">⚠ 请开启辅助功能服务</string>
+    <string name="interval_label">间隔：500ms（自动）</string>
+</resources>
